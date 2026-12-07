@@ -4,6 +4,7 @@ import { useState } from 'react';
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' });
+  const [consentGiven, setConsentGiven] = useState(false);
   const [status, setStatus] = useState(null); // null | 'sending' | 'success' | 'error'
 
   function handleChange(e) {
@@ -12,6 +13,10 @@ export default function ContactPage() {
 
   async function handleSubmit(e) {
     e.preventDefault();
+    if (!consentGiven) {
+      setStatus('error');
+      return;
+    }
     setStatus('sending');
     try {
       const res = await fetch('/api/contact', {
@@ -22,6 +27,7 @@ export default function ContactPage() {
       if (res.ok) {
         setStatus('success');
         setFormData({ name: '', email: '', phone: '', message: '' });
+        setConsentGiven(false);
       } else {
         setStatus('error');
       }
@@ -211,8 +217,29 @@ export default function ContactPage() {
                     />
                   </div>
 
+                  {/* DPA consent checkbox */}
+                  <div>
+                    <label className="flex items-start gap-3 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={consentGiven}
+                        onChange={(e) => setConsentGiven(e.target.checked)}
+                        required
+                        className="mt-1 w-5 h-5 shrink-0 accent-[#F59E0B]"
+                      />
+                      <span className="text-sm text-gray-600">
+                        I consent to Raymond Peters t/a Everyone Loves Raymond collecting and storing my personal information to respond to my enquiry, in accordance with their{' '}
+                        <a href="/privacy-policy" className="text-[#1B3A5C] hover:underline font-medium" target="_blank" rel="noopener noreferrer">
+                          Privacy Policy
+                        </a>. *
+                      </span>
+                    </label>
+                  </div>
+
                   {status === 'error' && (
-                    <p className="text-red-500 text-sm">Something went wrong. Please try WhatsApp instead.</p>
+                    <p className="text-red-500 text-sm">
+                      {!consentGiven ? 'Please tick the consent checkbox before sending.' : 'Something went wrong. Please try WhatsApp instead.'}
+                    </p>
                   )}
 
                   <button

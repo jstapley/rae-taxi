@@ -1,6 +1,7 @@
 import { Inter } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
+import CookieBanner from '@/components/CookieBanner';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -89,6 +90,7 @@ export default function RootLayout({ children }) {
         />
         <Navbar />
         <main className="flex-1">{children}</main>
+        <CookieBanner />
         <footer className="bg-[#1B3A5C] text-white py-10 mt-auto">
           <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
@@ -125,7 +127,13 @@ export default function RootLayout({ children }) {
             </div>
           </div>
           <div className="text-center text-blue-300 text-xs mt-8 border-t border-blue-800 pt-4">
-            &copy; {new Date().getFullYear()} Everyone Loves Raymond — Taxi &amp; Rentals. Antigua &amp; Barbuda. All rights reserved.
+            <p>&copy; {new Date().getFullYear()} Raymond Peters t/a Everyone Loves Raymond. Antigua &amp; Barbuda. All rights reserved.</p>
+            <div className="flex flex-wrap justify-center gap-4 md:gap-6 mt-3 text-blue-400">
+              <a href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
+              <a href="/terms" className="hover:text-white transition-colors">Terms &amp; Conditions</a>
+              <a href="/cookie-policy" className="hover:text-white transition-colors">Cookie Policy</a>
+              <a href="mailto:rae.js.peters@gmail.com?subject=Data Request" className="hover:text-white transition-colors">Data Request</a>
+            </div>
           </div>
         </footer>
       </body>

@@ -14,6 +14,7 @@ export default function BookingForm({ vehicle, pickupDate, dropoffDate, insuranc
     notes: '',
   });
   const [selectedInsurance, setSelectedInsurance] = useState(null);
+  const [consentGiven, setConsentGiven] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
@@ -46,6 +47,10 @@ export default function BookingForm({ vehicle, pickupDate, dropoffDate, insuranc
     }
     if (!formData.customer_name || !formData.customer_phone || !formData.license_number) {
       setError('Please fill in all required fields.');
+      return;
+    }
+    if (!consentGiven) {
+      setError('Please tick the consent checkbox before submitting your booking.');
       return;
     }
 
@@ -269,6 +274,25 @@ export default function BookingForm({ vehicle, pickupDate, dropoffDate, insuranc
           {error}
         </div>
       )}
+
+      {/* DPA consent checkbox */}
+      <div>
+        <label className="flex items-start gap-3 cursor-pointer">
+          <input
+            type="checkbox"
+            checked={consentGiven}
+            onChange={(e) => setConsentGiven(e.target.checked)}
+            required
+            className="mt-1 w-5 h-5 shrink-0 accent-[#F59E0B]"
+          />
+          <span className="text-sm text-gray-600">
+            I consent to Raymond Peters t/a Everyone Loves Raymond collecting and storing my personal information (including driver&apos;s licence details) to process my car rental booking, in accordance with their{' '}
+            <a href="/privacy-policy" className="text-[#1B3A5C] hover:underline font-medium" target="_blank" rel="noopener noreferrer">
+              Privacy Policy
+            </a>. *
+          </span>
+        </label>
+      </div>
 
       <button
         type="submit"

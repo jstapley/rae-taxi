@@ -12,6 +12,8 @@ export default function TaxiPage() {
     passengers: '1',
     notes: '',
   });
+  const [consentGiven, setConsentGiven] = useState(false);
+  const [consentError, setConsentError] = useState(false);
 
   function handleChange(e) {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -35,6 +37,12 @@ export default function TaxiPage() {
 
   async function handleSubmit(e) {
     e.preventDefault();
+    setConsentError(false);
+
+    if (!consentGiven) {
+      setConsentError(true);
+      return;
+    }
 
     // Save to DB (best effort)
     try {
@@ -231,6 +239,28 @@ export default function TaxiPage() {
                 placeholder="Flight number, arrival time, luggage count, special requirements..."
                 className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent resize-none"
               />
+            </div>
+
+            {/* DPA consent checkbox */}
+            <div>
+              <label className="flex items-start gap-3 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={consentGiven}
+                  onChange={(e) => { setConsentGiven(e.target.checked); setConsentError(false); }}
+                  required
+                  className="mt-1 w-5 h-5 shrink-0 accent-[#F59E0B]"
+                />
+                <span className="text-sm text-gray-600">
+                  I consent to Raymond Peters t/a Everyone Loves Raymond collecting and storing my personal information to process my taxi quote request, in accordance with their{' '}
+                  <a href="/privacy-policy" className="text-[#1B3A5C] hover:underline font-medium" target="_blank" rel="noopener noreferrer">
+                    Privacy Policy
+                  </a>. *
+                </span>
+              </label>
+              {consentError && (
+                <p className="text-red-500 text-sm mt-2">Please tick the consent checkbox before continuing.</p>
+              )}
             </div>
 
             {/* Submit */}
