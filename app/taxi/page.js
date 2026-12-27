@@ -158,20 +158,6 @@ export default function TaxiPage() {
                 <p className="text-gray-600 text-sm leading-relaxed">We accept Visa, Mastercard and all major debit &amp; credit cards. No need to worry about carrying cash.</p>
               </div>
             </div>
-            <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex items-start gap-4">
-              <div className="text-3xl shrink-0">📅</div>
-              <div>
-                <h3 className="font-bold text-[#166534] mb-1">Special Weekly Rates</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">Planning a full week of island exploration? Ask us about our discounted weekly packages — great value for extended stays.</p>
-              </div>
-            </div>
-            <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex items-start gap-4">
-              <div className="text-3xl shrink-0">🗓️</div>
-              <div>
-                <h3 className="font-bold text-[#166534] mb-1">Special Monthly Rates</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">Long-term stay? We offer flexible monthly rates for residents, expats, and long-stay visitors. Get in touch for a custom quote.</p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
