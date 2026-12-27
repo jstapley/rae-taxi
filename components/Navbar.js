@@ -24,7 +24,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-1 text-white no-underline">
           <span className="text-lg font-extrabold tracking-tight leading-tight">Peridot</span>
           <span className="text-[#CA8A04] font-semibold text-sm leading-tight ml-1">
-            Transportation Antigua
+            Transportation Services
           </span>
         </Link>
 
