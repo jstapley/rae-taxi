@@ -78,6 +78,13 @@ const localBusinessSchema = {
   serviceType: ['Airport Transfer', 'Private Taxi', 'Car Rental', 'Island Tour', 'Private Shuttle'],
   image: 'https://www.peridottransportationservices.com/vehicles/rav4.png',
   hasMap: 'https://maps.google.com/?q=St+John%27s+Antigua',
+  founder: {
+    '@type': 'Person',
+    name: 'Raymond Peters',
+    jobTitle: 'Owner & Driver',
+    telephone: '+12687345338',
+  },
+  sameAs: [],
 };
 
 export default function RootLayout({ children }) {
@@ -108,6 +115,7 @@ export default function RootLayout({ children }) {
                 <li><a href="/taxi" className="hover:text-white transition-colors">Taxi Service</a></li>
                 <li><a href="/car-rental" className="hover:text-white transition-colors">Car Rentals</a></li>
                 <li><a href="/blog" className="hover:text-white transition-colors">Blog</a></li>
+                <li><a href="/contact" className="hover:text-white transition-colors">Contact</a></li>
               </ul>
             </div>
             <div>

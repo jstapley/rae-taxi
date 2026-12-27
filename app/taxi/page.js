@@ -3,6 +3,38 @@
 import { useState } from 'react';
 import Link from 'next/link';
 
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How do I book a taxi in Antigua?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Send a WhatsApp message to +1 (268) 734-5338 with your pickup location, destination, and date/time. Raymond will respond with a quote usually within minutes.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you offer airport transfers in Antigua?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. We provide 24/7 airport pickup and drop-off services from V.C. Bird International Airport to any hotel, resort, or villa in Antigua.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'How much does a taxi cost in Antigua?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Taxi fares in Antigua are based on distance and destination. We offer fixed-rate airport transfers and quote-based fares for island tours and other trips. WhatsApp us for a fast quote.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I pay by card in the taxi?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. We accept Visa, Mastercard and all major debit and credit cards, as well as cash in USD or XCD.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you offer island tours in Antigua?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. We offer private island tours to Shirley Heights, Nelson\'s Dockyard, Stingray City, Fig Tree Drive, and more. Contact us to arrange a custom tour itinerary.' },
+    },
+  ],
+};
+
 export default function TaxiPage() {
   const [formData, setFormData] = useState({
     customer_name: '',
@@ -69,6 +101,10 @@ export default function TaxiPage() {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       {/* Hero */}
       <div
         className="text-white py-16 px-4 text-center"

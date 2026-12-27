@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Peridot Transportation Antigua — Private Taxi & Car Rentals',
-  description: "Antigua's trusted transportation. Book Peridot Taxi Services for airport transfers & island tours, or Peridot Car Rentals for self-drive SUVs island-wide.",
+  description: "Antigua's trusted taxi & car rental service. Airport transfers, island tours & self-drive SUVs from $70/day. Book online or via WhatsApp — available 7 days.",
   alternates: { canonical: 'https://www.peridottransportationservices.com' },
 };
 
@@ -21,7 +21,7 @@ export default function HomePage() {
             Antigua · Transportation Services
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
-            What can we help<br />you with today?
+            Taxi & Car Rental Services<br />in Antigua
           </h1>
           <p className="text-green-200 text-lg mb-12">
             Choose the service that fits your needs — private taxi or self-drive car rental, we&apos;ve got you covered.
