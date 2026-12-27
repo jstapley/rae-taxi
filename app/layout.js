@@ -14,13 +14,13 @@ export const metadata = {
     "Antigua's trusted transportation service. Book Peridot Taxi Services for airport transfers & island tours, or Peridot Car Rentals for self-drive SUVs island-wide. Available 7 days a week.",
   keywords:
     'taxi Antigua, car rental Antigua, airport transfer Antigua, Peridot taxi Antigua, Peridot car rentals Antigua, island tours Antigua, private driver Antigua',
-  metadataBase: new URL('https://www.privateluxurytransportationantigua.com'),
+  metadataBase: new URL('https://www.peridottransportationservices.com'),
   alternates: { canonical: '/' },
   openGraph: {
     title: "Peridot Transportation Antigua — Private Taxi & Car Rentals",
     description:
       "Antigua's trusted transportation. Airport transfers, island tours & self-drive SUV rentals island-wide. Available 7 days a week.",
-    url: 'https://www.privateluxurytransportationantigua.com',
+    url: 'https://www.peridottransportationservices.com',
     siteName: "Peridot Transportation Antigua",
     locale: 'en_US',
     type: 'website',
@@ -51,7 +51,7 @@ const localBusinessSchema = {
   name: 'Peridot Transportation Antigua',
   alternateName: 'Peridot Taxi & Car Rentals Antigua',
   description: "Antigua's trusted transportation service. Airport transfers, private taxi, car rentals & island tours.",
-  url: 'https://www.privateluxurytransportationantigua.com',
+  url: 'https://www.peridottransportationservices.com',
   telephone: '+12687345338',
   email: 'rae.js.peters@gmail.com',
   address: {
@@ -76,7 +76,7 @@ const localBusinessSchema = {
   },
   areaServed: { '@type': 'AdministrativeArea', name: 'Antigua and Barbuda' },
   serviceType: ['Airport Transfer', 'Private Taxi', 'Car Rental', 'Island Tour', 'Private Shuttle'],
-  image: 'https://www.privateluxurytransportationantigua.com/vehicles/rav4.png',
+  image: 'https://www.peridottransportationservices.com/vehicles/rav4.png',
   hasMap: 'https://maps.google.com/?q=St+John%27s+Antigua',
 };
 

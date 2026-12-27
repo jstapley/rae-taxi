@@ -28,7 +28,7 @@ export async function generateMetadata({ params }) {
   return {
     title: post.title,
     description: post.excerpt,
-    alternates: { canonical: `https://www.privateluxurytransportationantigua.com/blog/${slug}` },
+    alternates: { canonical: `https://www.peridottransportationservices.com/blog/${slug}` },
     openGraph: {
       title: post.title,
       description: post.excerpt,
@@ -56,15 +56,15 @@ export default async function BlogPostPage({ params }) {
     author: {
       '@type': 'Person',
       name: 'Raymond Peters',
-      url: 'https://www.privateluxurytransportationantigua.com',
+      url: 'https://www.peridottransportationservices.com',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Everyone Loves Raymond — Taxi & Rentals',
-      url: 'https://www.privateluxurytransportationantigua.com',
-      logo: { '@type': 'ImageObject', url: 'https://www.privateluxurytransportationantigua.com/vehicles/rav4.png' },
+      url: 'https://www.peridottransportationservices.com',
+      logo: { '@type': 'ImageObject', url: 'https://www.peridottransportationservices.com/vehicles/rav4.png' },
     },
-    mainEntityOfPage: `https://www.privateluxurytransportationantigua.com/blog/${slug}`,
+    mainEntityOfPage: `https://www.peridottransportationservices.com/blog/${slug}`,
   };
 
   return (

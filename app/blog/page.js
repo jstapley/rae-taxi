@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic';
 export const metadata = {
   title: 'Antigua Travel Blog — Local Tips & Island Guides',
   description: "Discover Antigua through local eyes. Travel tips, insider guides to beaches, restaurants, Shirley Heights, Nelson's Dockyard & more.",
-  alternates: { canonical: 'https://www.privateluxurytransportationantigua.com/blog' },
+  alternates: { canonical: 'https://www.peridottransportationservices.com/blog' },
 };
 
 async function getPosts() {

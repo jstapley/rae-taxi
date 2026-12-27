@@ -1,6 +1,6 @@
 export const metadata = {
   title: 'Terms & Conditions — Peridot Transportation Antigua',
-  description: 'Terms and Conditions for using privateluxurytransportationantigua.com.',
+  description: 'Terms and Conditions for using peridottransportationservices.com.',
 };
 
 export default function TermsPage() {

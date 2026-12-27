@@ -1,6 +1,6 @@
 export const metadata = {
   title: 'Cookie Policy — Peridot Transportation Antigua',
-  description: 'Cookie Policy for privateluxurytransportationantigua.com — what cookies we set and how to manage them.',
+  description: 'Cookie Policy for peridottransportationservices.com — what cookies we set and how to manage them.',
 };
 
 export default function CookiePolicyPage() {

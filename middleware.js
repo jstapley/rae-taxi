@@ -34,7 +34,7 @@ export function middleware(request) {
     pathname === '/'
   ) {
     const wwwUrl = request.nextUrl.clone();
-    wwwUrl.hostname = 'www.privateluxurytransportationantigua.com';
+    wwwUrl.hostname = 'www.peridottransportationservices.com';
     return NextResponse.redirect(wwwUrl, { status: 302 });
   }
 

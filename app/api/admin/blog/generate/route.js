@@ -11,7 +11,7 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Topic is required' }, { status: 400 });
     }
 
-    const prompt = `You are a travel and lifestyle writer for "Everyone Loves Raymond" — a private luxury transportation service in Antigua. Write an engaging, SEO-optimized blog post for the website privateluxurytransportationantigua.com.
+    const prompt = `You are a travel and lifestyle writer for "Everyone Loves Raymond" — a private luxury transportation service in Antigua. Write an engaging, SEO-optimized blog post for the website peridottransportationservices.com.
 
 Topic: ${topic}
 ${keyPoints ? `Key points to cover:\n${keyPoints}` : ''}

@@ -4,7 +4,7 @@ import { createServerClient } from '@/lib/supabase';
 export const metadata = {
   title: 'Car Rentals Antigua — Toyota RAV4, Honda Vezel & Subaru XV',
   description: 'Rent a car in Antigua from $70/day. Well-maintained SUVs with AC, available island-wide. Discounted rates for 2+ days. Book online or via WhatsApp.',
-  alternates: { canonical: 'https://www.privateluxurytransportationantigua.com/vehicles' },
+  alternates: { canonical: 'https://www.peridottransportationservices.com/vehicles' },
 };
 
 async function getVehicles() {
