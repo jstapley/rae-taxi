@@ -1,4 +1,50 @@
 import Link from 'next/link';
+import FAQAccordion from '@/components/FAQAccordion';
+
+const faqs = [
+  {
+    question: 'How do I book a taxi in Antigua?',
+    answer: 'The easiest way is to send Raymond a WhatsApp message at +1 (268) 734-5338 with your pickup location, destination, and date/time. You\'ll get a quote back within minutes. You can also fill in the booking form on our Taxi Service page.',
+  },
+  {
+    question: 'Do you offer airport pickups at V.C. Bird International Airport?',
+    answer: 'Yes — 24 hours a day, 7 days a week. Raymond will meet you at the airport and get you to your hotel, resort, or villa across Antigua. Just let us know your flight details and we\'ll be there.',
+  },
+  {
+    question: 'How much does a taxi cost in Antigua?',
+    answer: 'Fares are based on distance and destination. We offer fixed-rate airport transfers and quote-based fares for other trips. WhatsApp us with your route and we\'ll get you a price straight away — no obligation.',
+  },
+  {
+    question: 'What vehicles are available to rent, and how much do they cost?',
+    answer: 'Our fleet includes the Toyota RAV4, Honda Vezel, Subaru XV, and Honda CR-V — all well-maintained SUVs suited to Antigua\'s roads. Rates start from $70/day for 2+ day rentals. Visit our Car Rentals page for the full fleet and pricing.',
+  },
+  {
+    question: 'Can I pay by card?',
+    answer: 'Yes. We accept Visa, Mastercard and all major debit and credit cards, as well as cash in USD or Eastern Caribbean dollars (XCD).',
+  },
+  {
+    question: 'Do you offer island tours?',
+    answer: 'Absolutely. Raymond offers private tours to Shirley Heights, Nelson\'s Dockyard, Stingray City, Fig Tree Drive, and anywhere else on the island. Contact us to arrange a custom itinerary.',
+  },
+  {
+    question: 'Is there WiFi in the taxi?',
+    answer: 'Yes — complimentary WiFi is available on every taxi ride. Stay connected, stream, or navigate freely throughout your journey.',
+  },
+  {
+    question: 'Can I get a rental car delivered to my hotel or the airport?',
+    answer: 'Yes. We offer hotel delivery and airport pickup for all car rentals at no extra charge. Just let us know your location and preferred time when you book.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(({ question, answer }) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
 
 export const metadata = {
   title: 'Peridot Transportation Antigua — Private Taxi & Car Rentals',
@@ -9,6 +55,10 @@ export const metadata = {
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       {/* Hero — split service selector */}
       <section
         className="relative py-20 px-4 text-white text-center"
@@ -125,6 +175,26 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-16 px-4 bg-white border-t border-gray-100">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-center text-3xl font-bold text-[#166534] mb-3">
+            Frequently Asked Questions
+          </h2>
+          <p className="text-center text-gray-500 mb-10">
+            Everything you need to know about getting around Antigua with Peridot.
+          </p>
+          <FAQAccordion faqs={faqs} />
+          <p className="text-center text-sm text-gray-400 mt-8">
+            Still have a question?{' '}
+            <a href="https://wa.me/12687345338" target="_blank" rel="noopener noreferrer" className="text-[#16A34A] font-medium hover:underline">
+              Message Raymond on WhatsApp
+            </a>{' '}
+            and he&apos;ll get back to you within minutes.
+          </p>
         </div>
       </section>
 
