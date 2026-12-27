@@ -30,8 +30,7 @@ export function middleware(request) {
     pathname.startsWith('/vehicles') ||
     pathname.startsWith('/car-rental') ||
     pathname.startsWith('/taxi') ||
-    pathname.startsWith('/contact') ||
-    pathname === '/'
+    pathname.startsWith('/contact')
   ) {
     const wwwUrl = request.nextUrl.clone();
     wwwUrl.hostname = 'www.peridottransportationservices.com';
