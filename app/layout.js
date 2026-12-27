@@ -7,28 +7,28 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
   title: {
-    default: "Everyone Loves Raymond — Private Luxury Transportation Antigua",
-    template: "%s | Everyone Loves Raymond Antigua",
+    default: "Peridot Transportation Antigua — Private Taxi & Car Rentals",
+    template: "%s | Peridot Transportation Antigua",
   },
   description:
-    "Raymond's private luxury transportation service in Antigua. Airport transfers, private taxi, car rentals & island tours. Available 7 days a week.",
+    "Antigua's trusted transportation service. Book Peridot Taxi Services for airport transfers & island tours, or Peridot Car Rentals for self-drive SUVs island-wide. Available 7 days a week.",
   keywords:
-    'private luxury transportation Antigua, private taxi Antigua, airport transfer Antigua, car rental Antigua, taxi Antigua, Raymond Antigua, island tours Antigua',
+    'taxi Antigua, car rental Antigua, airport transfer Antigua, Peridot taxi Antigua, Peridot car rentals Antigua, island tours Antigua, private driver Antigua',
   metadataBase: new URL('https://www.privateluxurytransportationantigua.com'),
   alternates: { canonical: '/' },
   openGraph: {
-    title: "Everyone Loves Raymond — Private Luxury Transportation Antigua",
+    title: "Peridot Transportation Antigua — Private Taxi & Car Rentals",
     description:
-      "Raymond's private luxury transportation service in Antigua. Airport transfers, private taxi, car rentals & island tours.",
+      "Antigua's trusted transportation. Airport transfers, island tours & self-drive SUV rentals island-wide. Available 7 days a week.",
     url: 'https://www.privateluxurytransportationantigua.com',
-    siteName: "Everyone Loves Raymond — Taxi & Rentals",
+    siteName: "Peridot Transportation Antigua",
     locale: 'en_US',
     type: 'website',
-    images: [{ url: '/vehicles/rav4.png', width: 1200, height: 630, alt: 'Everyone Loves Raymond — Taxi & Rentals Antigua' }],
+    images: [{ url: '/vehicles/rav4.png', width: 1200, height: 630, alt: 'Peridot Transportation Antigua — Taxi & Car Rentals' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Everyone Loves Raymond — Private Luxury Transportation Antigua",
+    title: "Peridot Transportation Antigua — Private Taxi & Car Rentals",
     description: "Airport transfers, private taxi & car rentals in Antigua. Available 7 days a week.",
   },
   robots: {
@@ -37,20 +37,20 @@ export const metadata = {
     googleBot: { index: true, follow: true, 'max-image-preview': 'large' },
   },
   manifest: '/manifest.json',
-  themeColor: '#1B3A5C',
+  themeColor: '#166534',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'RAE Taxi & Rentals',
+    title: 'Peridot Transportation',
   },
 };
 
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': ['LocalBusiness', 'TaxiService'],
-  name: 'Everyone Loves Raymond — Taxi & Rentals',
-  alternateName: 'RAE Taxi & Rentals Antigua',
-  description: "Raymond's private luxury transportation service in Antigua. Airport transfers, private taxi, car rentals & island tours.",
+  name: 'Peridot Transportation Antigua',
+  alternateName: 'Peridot Taxi & Car Rentals Antigua',
+  description: "Antigua's trusted transportation service. Airport transfers, private taxi, car rentals & island tours.",
   url: 'https://www.privateluxurytransportationantigua.com',
   telephone: '+12687345338',
   email: 'rae.js.peters@gmail.com',
@@ -91,28 +91,28 @@ export default function RootLayout({ children }) {
         <Navbar />
         <main className="flex-1">{children}</main>
         <CookieBanner />
-        <footer className="bg-[#1B3A5C] text-white py-10 mt-auto">
+        <footer className="bg-[#166534] text-white py-10 mt-auto">
           <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
               <h3 className="text-xl font-bold mb-2">
-                Everyone Loves Raymond <span className="text-[#F59E0B]">Taxi & Rentals</span>
+                Peridot <span className="text-[#CA8A04]">Transportation Antigua</span>
               </h3>
-              <p className="text-blue-200 text-sm">
-                Antigua&apos;s private luxury transportation service. Airport transfers, private shuttle &amp; car rentals island-wide.
+              <p className="text-green-200 text-sm">
+                Antigua&apos;s trusted transportation service. Airport transfers, private taxi &amp; car rentals island-wide.
               </p>
             </div>
             <div>
-              <h4 className="font-semibold mb-2 text-[#F59E0B]">Quick Links</h4>
-              <ul className="space-y-1 text-blue-200 text-sm">
+              <h4 className="font-semibold mb-2 text-[#CA8A04]">Quick Links</h4>
+              <ul className="space-y-1 text-green-200 text-sm">
                 <li><a href="/" className="hover:text-white transition-colors">Home</a></li>
                 <li><a href="/taxi" className="hover:text-white transition-colors">Taxi Service</a></li>
                 <li><a href="/car-rental" className="hover:text-white transition-colors">Car Rentals</a></li>
-                <li><a href="/taxi" className="hover:text-white transition-colors">Taxi Service</a></li>
+                <li><a href="/blog" className="hover:text-white transition-colors">Blog</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold mb-2 text-[#F59E0B]">Contact Us</h4>
-              <p className="text-blue-200 text-sm mb-2">Available 7 days a week</p>
+              <h4 className="font-semibold mb-2 text-[#CA8A04]">Contact Us</h4>
+              <p className="text-green-200 text-sm mb-2">Available 7 days a week</p>
               <a
                 href={`https://wa.me/${process.env.NEXT_PUBLIC_OWNER_WHATSAPP}`}
                 target="_blank"
@@ -126,9 +126,9 @@ export default function RootLayout({ children }) {
               </a>
             </div>
           </div>
-          <div className="text-center text-blue-300 text-xs mt-8 border-t border-blue-800 pt-4">
-            <p>&copy; {new Date().getFullYear()} Raymond Peters t/a Everyone Loves Raymond. Antigua &amp; Barbuda. All rights reserved.</p>
-            <div className="flex flex-wrap justify-center gap-4 md:gap-6 mt-3 text-blue-400">
+          <div className="text-center text-green-300 text-xs mt-8 border-t border-green-800 pt-4">
+            <p>&copy; {new Date().getFullYear()} Raymond Peters t/a Peridot Transportation. Antigua &amp; Barbuda. All rights reserved.</p>
+            <div className="flex flex-wrap justify-center gap-4 md:gap-6 mt-3 text-green-400">
               <a href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
               <a href="/terms" className="hover:text-white transition-colors">Terms &amp; Conditions</a>
               <a href="/cookie-policy" className="hover:text-white transition-colors">Cookie Policy</a>

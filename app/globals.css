@@ -2,8 +2,8 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --color-primary: #1B3A5C;
-  --color-accent: #F59E0B;
+  --color-primary: #166534;
+  --color-accent: #CA8A04;
   --color-cta: #16A34A;
   --color-bg: #F8FAFC;
 }
@@ -16,6 +16,6 @@ body {
 
 /* react-day-picker custom accent colors */
 .rdp-root {
-  --rdp-accent-color: #F59E0B;
-  --rdp-accent-background-color: #FEF3C7;
+  --rdp-accent-color: #CA8A04;
+  --rdp-accent-background-color: #FEF9C3;
 }

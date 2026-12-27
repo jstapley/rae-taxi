@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Terms & Conditions — Everyone Loves Raymond Taxi & Rentals',
+  title: 'Terms & Conditions — Peridot Transportation Antigua',
   description: 'Terms and Conditions for using privateluxurytransportationantigua.com.',
 };
 

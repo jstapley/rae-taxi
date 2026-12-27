@@ -54,6 +54,7 @@ export default function CarRentalPage() {
           <div className="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-5">
             Antigua · Car Rentals
           </div>
+          <img src="/logo-carrental.png" alt="Peridot Car Rentals" className="w-36 h-36 mx-auto mb-4 object-contain" />
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
             Peridot Car Rentals
           </h1>
@@ -80,28 +81,23 @@ export default function CarRentalPage() {
         </div>
       </div>
 
-      {/* Why Peridot */}
-      <section className="py-14 px-4 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-center text-3xl font-bold text-[#1B3A5C] mb-10">Why Rent with Peridot?</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { icon: '🚗', title: 'Modern Fleet', desc: 'Fully AC\'d SUVs maintained to the highest standard. Perfect for Antigua\'s roads.' },
-              { icon: '💰', title: 'Transparent Pricing', desc: 'From $70/day for 2+ days. One-day rentals just $5 more. No surprises at checkout.' },
-              { icon: '🏝️', title: 'Island-Wide Service', desc: 'Pickup and drop-off anywhere on the island. We come to your hotel or the airport.' },
-            ].map((f) => (
-              <div key={f.title} className="bg-[#F8FAFC] rounded-2xl p-8 text-center border border-gray-100 shadow-sm">
-                <div className="text-5xl mb-4">{f.icon}</div>
-                <h3 className="text-xl font-bold text-[#1B3A5C] mb-2">{f.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{f.desc}</p>
-              </div>
-            ))}
-          </div>
+      {/* Blog CTA strip */}
+      <section className="py-5 px-6 bg-[#CA8A04]">
+        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-[#14532D] font-semibold text-sm sm:text-base text-center sm:text-left">
+            🌴 <span className="font-bold">365 days of sunshine.</span> Shirley Heights sunsets, hidden beaches, Nelson's Dockyard, Stingray City & more — your Antigua adventure starts here.
+          </p>
+          <Link
+            href="/blog"
+            className="shrink-0 bg-[#14532D] hover:bg-[#166534] text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-colors whitespace-nowrap"
+          >
+            Explore Things To Do →
+          </Link>
         </div>
       </section>
 
       {/* Vehicle Fleet */}
-      <section className="py-14 px-4 bg-[#F8FAFC]">
+      <section className="py-14 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-[#1B3A5C] mb-2 text-center">Our Fleet</h2>
           <p className="text-gray-500 text-center mb-10">Click a vehicle to view details and make a booking</p>
@@ -150,6 +146,26 @@ export default function CarRentalPage() {
               ))}
             </div>
           )}
+        </div>
+      </section>
+
+      {/* Why Peridot */}
+      <section className="py-14 px-4 bg-[#F8FAFC]">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-center text-3xl font-bold text-[#1B3A5C] mb-10">Why Rent with Peridot?</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              { icon: '🚗', title: 'Modern Fleet', desc: 'Fully AC\'d SUVs maintained to the highest standard. Perfect for Antigua\'s roads.' },
+              { icon: '💰', title: 'Transparent Pricing', desc: 'From $70/day for 2+ days. One-day rentals just $5 more. No surprises at checkout.' },
+              { icon: '🏝️', title: 'Island-Wide Service', desc: 'Pickup and drop-off anywhere on the island. We come to your hotel or the airport.' },
+            ].map((f) => (
+              <div key={f.title} className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm">
+                <div className="text-5xl mb-4">{f.icon}</div>
+                <h3 className="text-xl font-bold text-[#1B3A5C] mb-2">{f.title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{f.desc}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -275,10 +291,10 @@ export default function CarRentalPage() {
       </section>
 
       {/* Need a taxi instead? */}
-      <section className="py-10 px-4 bg-[#1B3A5C] text-white text-center">
-        <p className="text-blue-200 mb-3">Need a taxi or private driver instead?</p>
-        <Link href="/taxi" className="inline-block bg-[#F59E0B] hover:bg-yellow-500 text-[#1B3A5C] font-bold px-8 py-3 rounded-xl transition-colors">
-          Book Raymond&apos;s Taxi Service
+      <section className="py-10 px-4 bg-[#166534] text-white text-center">
+        <p className="text-green-200 mb-3">Need a taxi or private driver instead?</p>
+        <Link href="/taxi" className="inline-block bg-[#CA8A04] hover:bg-yellow-600 text-[#14532D] font-bold px-8 py-3 rounded-xl transition-colors">
+          Book a Taxi
         </Link>
       </section>
 

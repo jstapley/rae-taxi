@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 
 export default function TaxiPage() {
   const [formData, setFormData] = useState({
@@ -71,23 +72,24 @@ export default function TaxiPage() {
       {/* Hero */}
       <div
         className="text-white py-16 px-4 text-center"
-        style={{ background: 'linear-gradient(135deg, #1B3A5C 0%, #2d5986 50%, #1B3A5C 100%)' }}
+        style={{ background: 'linear-gradient(135deg, #14532D 0%, #166534 50%, #14532D 100%)' }}
       >
         <div className="max-w-3xl mx-auto">
           <div className="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-5">
             Antigua · Taxi Service
           </div>
+          <img src="/logo-taxi.png" alt="Peridot Taxi Services" className="w-36 h-36 mx-auto mb-4 object-contain" />
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-            Everyone Loves Raymond
+            Peridot Taxi Services
           </h1>
-          <p className="text-blue-200 text-lg mb-8 max-w-2xl mx-auto">
-            Private luxury transportation across Antigua. Airport pickups, hotel transfers,
-            island tours — prompt, professional, always with a smile.
+          <p className="text-green-200 text-lg mb-8 max-w-2xl mx-auto">
+            Professional taxi service across Antigua. Airport pickups, hotel transfers,
+            island tours — prompt, reliable, always with a smile.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="tel:+12687345338"
-              className="bg-white text-[#1B3A5C] hover:bg-blue-50 font-bold px-8 py-4 rounded-xl text-lg transition-colors shadow-lg"
+              className="bg-white text-[#166534] hover:bg-green-50 font-bold px-8 py-4 rounded-xl text-lg transition-colors shadow-lg"
             >
               📞 Call +1 (268) 734-5338
             </a>
@@ -95,13 +97,28 @@ export default function TaxiPage() {
               href="https://wa.me/12687345338"
               target="_blank"
               rel="noopener noreferrer"
-              className="border-2 border-white text-white hover:bg-white hover:text-[#1B3A5C] font-bold px-8 py-4 rounded-xl text-lg transition-colors"
+              className="border-2 border-white text-white hover:bg-white hover:text-[#166534] font-bold px-8 py-4 rounded-xl text-lg transition-colors"
             >
               WhatsApp Us
             </a>
           </div>
         </div>
       </div>
+
+      {/* Blog CTA strip */}
+      <section className="py-5 px-6 bg-[#CA8A04]">
+        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-[#14532D] font-semibold text-sm sm:text-base text-center sm:text-left">
+            🌴 <span className="font-bold">365 days of sunshine.</span> Shirley Heights sunsets, hidden beaches, Nelson&apos;s Dockyard, Stingray City &amp; more — your Antigua adventure starts here.
+          </p>
+          <Link
+            href="/blog"
+            className="shrink-0 bg-[#14532D] hover:bg-[#166534] text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-colors whitespace-nowrap"
+          >
+            Explore Things To Do →
+          </Link>
+        </div>
+      </section>
 
       {/* How it works */}
       <section className="py-10 px-4 bg-white border-b border-gray-100">
@@ -112,20 +129,57 @@ export default function TaxiPage() {
             { step: '3', label: 'Confirm & ride', desc: 'Approve the quote and Raymond will be there.' },
           ].map((s) => (
             <div key={s.step} className="flex flex-col items-center gap-2">
-              <div className="w-10 h-10 rounded-full bg-[#F59E0B] text-[#1B3A5C] font-extrabold text-lg flex items-center justify-center">
+              <div className="w-10 h-10 rounded-full bg-[#CA8A04] text-[#14532D] font-extrabold text-lg flex items-center justify-center">
                 {s.step}
               </div>
-              <div className="font-semibold text-[#1B3A5C]">{s.label}</div>
+              <div className="font-semibold text-[#166534]">{s.label}</div>
               <div className="text-sm text-gray-500">{s.desc}</div>
             </div>
           ))}
         </div>
       </section>
 
+      {/* Perks & Rates */}
+      <section className="py-12 px-4 bg-[#F8FAFC]">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-center text-2xl font-bold text-[#166534] mb-8">More Reasons to Ride with Peridot</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex items-start gap-4">
+              <div className="text-3xl shrink-0">📶</div>
+              <div>
+                <h3 className="font-bold text-[#166534] mb-1">Free WiFi On Board</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">Stay connected on the go. Complimentary WiFi available in every ride — stream, message, or navigate freely.</p>
+              </div>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex items-start gap-4">
+              <div className="text-3xl shrink-0">💳</div>
+              <div>
+                <h3 className="font-bold text-[#166534] mb-1">Pay by Card</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">We accept Visa, Mastercard and all major debit &amp; credit cards. No need to worry about carrying cash.</p>
+              </div>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex items-start gap-4">
+              <div className="text-3xl shrink-0">📅</div>
+              <div>
+                <h3 className="font-bold text-[#166534] mb-1">Special Weekly Rates</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">Planning a full week of island exploration? Ask us about our discounted weekly packages — great value for extended stays.</p>
+              </div>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex items-start gap-4">
+              <div className="text-3xl shrink-0">🗓️</div>
+              <div>
+                <h3 className="font-bold text-[#166534] mb-1">Special Monthly Rates</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">Long-term stay? We offer flexible monthly rates for residents, expats, and long-stay visitors. Get in touch for a custom quote.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Booking Form */}
       <section className="py-14 px-4 bg-[#F8FAFC]">
         <div className="max-w-2xl mx-auto">
-          <h2 className="text-2xl font-bold text-[#1B3A5C] mb-2">Request a Quote</h2>
+          <h2 className="text-2xl font-bold text-[#166534] mb-2">Request a Quote</h2>
           <p className="text-gray-500 mb-6">
             Fill in the details below and Raymond will send you a price via WhatsApp — usually within minutes.
           </p>
@@ -144,7 +198,7 @@ export default function TaxiPage() {
                   value={formData.customer_name}
                   onChange={handleChange}
                   placeholder="John Smith"
-                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent"
+                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
                 />
               </div>
               <div>
@@ -158,7 +212,7 @@ export default function TaxiPage() {
                   value={formData.customer_phone}
                   onChange={handleChange}
                   placeholder="+1 268 555 0000"
-                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent"
+                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
                 />
               </div>
             </div>
@@ -175,7 +229,7 @@ export default function TaxiPage() {
                 value={formData.pickup_location}
                 onChange={handleChange}
                 placeholder="e.g. V.C. Bird International Airport, hotel name, address..."
-                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent"
+                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
               />
             </div>
 
@@ -191,7 +245,7 @@ export default function TaxiPage() {
                 value={formData.dropoff_location}
                 onChange={handleChange}
                 placeholder="e.g. Jolly Beach Resort, English Harbour, hotel name..."
-                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent"
+                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
               />
             </div>
 
@@ -206,7 +260,7 @@ export default function TaxiPage() {
                   name="pickup_datetime"
                   value={formData.pickup_datetime}
                   onChange={handleChange}
-                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent"
+                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
                 />
               </div>
               <div>
@@ -217,7 +271,7 @@ export default function TaxiPage() {
                   name="passengers"
                   value={formData.passengers}
                   onChange={handleChange}
-                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent bg-white"
+                  className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent bg-white"
                 >
                   {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
                     <option key={n} value={n}>{n} passenger{n > 1 ? 's' : ''}</option>
@@ -237,7 +291,7 @@ export default function TaxiPage() {
                 onChange={handleChange}
                 rows={3}
                 placeholder="Flight number, arrival time, luggage count, special requirements..."
-                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#F59E0B] focus:border-transparent resize-none"
+                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent resize-none"
               />
             </div>
 
@@ -249,11 +303,11 @@ export default function TaxiPage() {
                   checked={consentGiven}
                   onChange={(e) => { setConsentGiven(e.target.checked); setConsentError(false); }}
                   required
-                  className="mt-1 w-5 h-5 shrink-0 accent-[#F59E0B]"
+                  className="mt-1 w-5 h-5 shrink-0 accent-[#CA8A04]"
                 />
                 <span className="text-sm text-gray-600">
                   I consent to Raymond Peters t/a Everyone Loves Raymond collecting and storing my personal information to process my taxi quote request, in accordance with their{' '}
-                  <a href="/privacy-policy" className="text-[#1B3A5C] hover:underline font-medium" target="_blank" rel="noopener noreferrer">
+                  <a href="/privacy-policy" className="text-[#166534] hover:underline font-medium" target="_blank" rel="noopener noreferrer">
                     Privacy Policy
                   </a>. *
                 </span>

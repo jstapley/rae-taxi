@@ -55,7 +55,7 @@ export async function POST(request) {
     // Send email notification (best effort)
     try {
       await resend.emails.send({
-        from: 'Everyone Loves Raymond <bookings@privateluxurytransportationantigua.com>',
+        from: 'Peridot Transportation <bookings@privateluxurytransportationantigua.com>',
         to: 'rae.js.peters@gmail.com',
         bcc: 'jeff@stapleyinc.com',
         subject: `New Taxi Quote Request — ${customer_name.trim()}`,

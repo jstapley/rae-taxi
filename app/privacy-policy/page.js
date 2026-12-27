@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Privacy Policy — Everyone Loves Raymond Taxi & Rentals',
+  title: 'Privacy Policy — Peridot Transportation Antigua',
   description: 'Privacy Policy for privateluxurytransportationantigua.com under the Antigua & Barbuda Data Protection Act 2013.',
 };
 

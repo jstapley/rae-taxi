@@ -1,8 +1,8 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Everyone Loves Raymond — Private Taxi & Peridot Car Rentals Antigua',
-  description: "Antigua's trusted transportation services. Book Raymond's private taxi or rent a car with Peridot Car Rentals. Airport transfers, island tours & SUV rentals island-wide.",
+  title: 'Peridot Transportation Antigua — Private Taxi & Car Rentals',
+  description: "Antigua's trusted transportation. Book Peridot Taxi Services for airport transfers & island tours, or Peridot Car Rentals for self-drive SUVs island-wide.",
   alternates: { canonical: 'https://www.privateluxurytransportationantigua.com' },
 };
 
@@ -12,19 +12,19 @@ export default function HomePage() {
       {/* Hero — split service selector */}
       <section
         className="relative py-20 px-4 text-white text-center"
-        style={{ background: 'linear-gradient(135deg, #1B3A5C 0%, #2d5986 60%, #1B3A5C 100%)' }}
+        style={{ background: 'linear-gradient(135deg, #14532D 0%, #166534 60%, #14532D 100%)' }}
       >
-        <div className="absolute top-0 right-0 w-96 h-96 bg-[#F59E0B] opacity-10 rounded-full -translate-y-1/2 translate-x-1/2" />
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#CA8A04] opacity-10 rounded-full -translate-y-1/2 translate-x-1/2" />
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-white opacity-5 rounded-full translate-y-1/2 -translate-x-1/2" />
         <div className="relative z-10 max-w-3xl mx-auto">
-          <div className="inline-block bg-[#F59E0B] text-[#1B3A5C] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-6">
+          <div className="inline-block bg-[#CA8A04] text-[#14532D] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-6">
             Antigua · Transportation Services
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
             What can we help<br />you with today?
           </h1>
-          <p className="text-blue-200 text-lg mb-12">
-            Choose the service that fits your needs — private taxi or car rental, we&apos;ve got you covered.
+          <p className="text-green-200 text-lg mb-12">
+            Choose the service that fits your needs — private taxi or self-drive car rental, we&apos;ve got you covered.
           </p>
 
           {/* Service cards */}
@@ -32,17 +32,20 @@ export default function HomePage() {
             {/* Taxi card */}
             <Link
               href="/taxi"
-              className="group bg-white/10 hover:bg-[#F59E0B] border-2 border-white/30 hover:border-[#F59E0B] rounded-2xl p-7 text-left transition-all duration-200 hover:text-[#1B3A5C] hover:scale-[1.02]"
+              className="group bg-white hover:bg-[#CA8A04] border-2 border-white/20 hover:border-[#CA8A04] rounded-2xl p-7 text-left transition-all duration-200 hover:scale-[1.02]"
             >
-              <div className="text-5xl mb-4">🚕</div>
-              <h2 className="text-xl font-extrabold mb-2 group-hover:text-[#1B3A5C]">
-                Taxi Service
+              <img src="/logo-taxi.png" alt="Peridot Taxi Services" className="w-32 h-32 mx-auto mb-4 object-contain" />
+              <h2 className="text-xl font-extrabold mb-3 text-[#166534] group-hover:text-[#14532D]">
+                Peridot Taxi Services
               </h2>
-              <p className="text-blue-200 group-hover:text-[#1B3A5C]/80 text-sm leading-relaxed mb-4">
-                Airport pickups, hotel transfers &amp; island tours with Raymond.
-                Quote via WhatsApp — usually within minutes.
-              </p>
-              <span className="inline-block bg-[#F59E0B] group-hover:bg-[#1B3A5C] group-hover:text-white text-[#1B3A5C] font-bold px-5 py-2 rounded-xl text-sm transition-colors">
+              <ul className="text-gray-600 group-hover:text-[#14532D]/80 text-sm leading-relaxed mb-4 space-y-1">
+                <li>✈️ Airport Transfers</li>
+                <li>🌴 Island Tours</li>
+                <li>🍽️ Dinner Runs</li>
+                <li>🛒 Grocery Shopping &amp; Errands</li>
+                <li>⭐ Executive &amp; VIP Private Rides</li>
+              </ul>
+              <span className="inline-block bg-[#CA8A04] group-hover:bg-[#14532D] group-hover:text-white text-[#14532D] font-bold px-5 py-2 rounded-xl text-sm transition-colors">
                 I need a taxi!
               </span>
             </Link>
@@ -50,17 +53,20 @@ export default function HomePage() {
             {/* Car rental card */}
             <Link
               href="/car-rental"
-              className="group bg-white/10 hover:bg-emerald-500 border-2 border-white/30 hover:border-emerald-500 rounded-2xl p-7 text-left transition-all duration-200 hover:text-white hover:scale-[1.02]"
+              className="group bg-white hover:bg-emerald-600 border-2 border-white/20 hover:border-emerald-600 rounded-2xl p-7 text-left transition-all duration-200 hover:text-white hover:scale-[1.02]"
             >
-              <div className="text-5xl mb-4">🚗</div>
-              <h2 className="text-xl font-extrabold mb-2">
-                Car Rentals
+              <img src="/logo-carrental.png" alt="Peridot Car Rentals" className="w-32 h-32 mx-auto mb-4 object-contain" />
+              <h2 className="text-xl font-extrabold mb-3 text-[#166534] group-hover:text-white">
+                Peridot Car Rentals
               </h2>
-              <p className="text-blue-200 group-hover:text-white/90 text-sm leading-relaxed mb-4">
-                Self-drive SUVs from $70/day. Toyota RAV4, Honda Vezel &amp; Subaru XV.
-                Discounted rates for 2+ days.
-              </p>
-              <span className="inline-block bg-emerald-500 group-hover:bg-white group-hover:text-emerald-700 text-white font-bold px-5 py-2 rounded-xl text-sm transition-colors">
+              <ul className="text-gray-600 group-hover:text-white/90 text-sm leading-relaxed mb-4 space-y-1">
+                <li>✈️ Airport Delivery</li>
+                <li>🏨 Hotel Pick-Up &amp; Delivery</li>
+                <li>💰 No Hidden Fees</li>
+                <li>🚙 RAV4, Vezel, Subaru XV &amp; more</li>
+                <li>⛽ Fuel Efficient Fleet</li>
+              </ul>
+              <span className="inline-block bg-emerald-600 group-hover:bg-white group-hover:text-emerald-700 text-white font-bold px-5 py-2 rounded-xl text-sm transition-colors">
                 I need a car!
               </span>
             </Link>
@@ -72,8 +78,8 @@ export default function HomePage() {
       <section className="bg-white py-6 px-4 border-b border-gray-100">
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-gray-600">
           <div className="flex items-center gap-2">
-            <span className="font-semibold text-[#1B3A5C]">Taxi:</span>
-            <a href="tel:+12687345338" className="hover:text-[#1B3A5C] font-medium">+1 (268) 734-5338</a>
+            <span className="font-semibold text-[#166534]">Taxi:</span>
+            <a href="tel:+12687345338" className="hover:text-[#166534] font-medium">+1 (268) 734-5338</a>
             <span className="text-gray-300">|</span>
             <a href="https://wa.me/12687345338" target="_blank" rel="noopener noreferrer" className="text-[#16A34A] font-medium hover:underline">WhatsApp</a>
           </div>
@@ -87,10 +93,25 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Blog CTA strip */}
+      <section className="py-5 px-6 bg-[#CA8A04]">
+        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-[#14532D] font-semibold text-sm sm:text-base text-center sm:text-left">
+            🌴 <span className="font-bold">365 days of sunshine.</span> Shirley Heights sunsets, hidden beaches, Nelson&apos;s Dockyard, Stingray City &amp; more — your Antigua adventure starts here.
+          </p>
+          <Link
+            href="/blog"
+            className="shrink-0 bg-[#14532D] hover:bg-[#166534] text-white font-bold px-6 py-2.5 rounded-xl text-sm transition-colors whitespace-nowrap"
+          >
+            Explore Things To Do →
+          </Link>
+        </div>
+      </section>
+
       {/* Features */}
       <section className="py-16 px-4 bg-[#F8FAFC]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-center text-3xl font-bold text-[#1B3A5C] mb-10">Why Choose Us?</h2>
+          <h2 className="text-center text-3xl font-bold text-[#166534] mb-10">Why Choose Us?</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { icon: '🌴', title: 'Local Expertise', desc: 'Born and raised in Antigua. We know every road, resort, and hidden gem on the island.' },
@@ -99,7 +120,7 @@ export default function HomePage() {
             ].map((f) => (
               <div key={f.title} className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
                 <div className="text-5xl mb-4">{f.icon}</div>
-                <h3 className="text-xl font-bold text-[#1B3A5C] mb-2">{f.title}</h3>
+                <h3 className="text-xl font-bold text-[#166534] mb-2">{f.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{f.desc}</p>
               </div>
             ))}

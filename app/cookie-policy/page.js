@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Cookie Policy — Everyone Loves Raymond Taxi & Rentals',
+  title: 'Cookie Policy — Peridot Transportation Antigua',
   description: 'Cookie Policy for privateluxurytransportationantigua.com — what cookies we set and how to manage them.',
 };
 

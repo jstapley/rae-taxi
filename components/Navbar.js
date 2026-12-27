@@ -17,13 +17,13 @@ export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <nav className="bg-[#1B3A5C] text-white shadow-lg sticky top-0 z-50">
+    <nav className="bg-[#166534] text-white shadow-lg sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-1 text-white no-underline">
-          <span className="text-lg font-extrabold tracking-tight leading-tight">Everyone Loves Raymond</span>
-          <span className="text-[#F59E0B] font-semibold text-sm leading-tight ml-1">
-            Taxi &amp; Rentals
+          <span className="text-lg font-extrabold tracking-tight leading-tight">Peridot</span>
+          <span className="text-[#CA8A04] font-semibold text-sm leading-tight ml-1">
+            Transportation Antigua
           </span>
         </Link>
 
@@ -33,8 +33,8 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-[#F59E0B] ${
-                pathname === link.href ? 'text-[#F59E0B]' : 'text-white'
+              className={`text-sm font-medium transition-colors hover:text-[#CA8A04] ${
+                pathname === link.href ? 'text-[#CA8A04]' : 'text-white'
               }`}
             >
               {link.label}
@@ -73,14 +73,14 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-[#152d47] border-t border-blue-800 px-4 pb-4">
+        <div className="md:hidden bg-[#14532D] border-t border-green-800 px-4 pb-4">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className={`block py-3 text-sm font-medium border-b border-blue-800 transition-colors hover:text-[#F59E0B] ${
-                pathname === link.href ? 'text-[#F59E0B]' : 'text-white'
+              className={`block py-3 text-sm font-medium border-b border-green-800 transition-colors hover:text-[#CA8A04] ${
+                pathname === link.href ? 'text-[#CA8A04]' : 'text-white'
               }`}
             >
               {link.label}
