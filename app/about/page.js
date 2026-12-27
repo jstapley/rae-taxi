@@ -89,12 +89,12 @@ export default function AboutPage() {
 
           {/* Photo */}
           <div className="flex flex-col items-center md:items-start">
-            <div className="w-full max-w-sm rounded-3xl overflow-hidden shadow-lg bg-gradient-to-br from-[#14532D] to-[#166534] aspect-[3/4] flex items-center justify-center">
-              {/* TODO: Replace with Raymond's photo */}
-              <div className="text-center px-8">
-                <div className="text-8xl mb-4">👤</div>
-                <p className="text-green-200 text-sm font-medium">Photo coming soon</p>
-              </div>
+            <div className="w-full max-w-sm rounded-3xl overflow-hidden shadow-lg">
+              <img
+                src="/raymond.jpg"
+                alt="Raymond Peters — Owner of Peridot Transportation Services Antigua"
+                className="w-full h-auto object-cover"
+              />
             </div>
             <div className="mt-6 bg-white rounded-2xl border border-gray-100 shadow-sm p-5 w-full max-w-sm">
               <h3 className="font-bold text-[#166534] mb-3">Get in Touch</h3>
