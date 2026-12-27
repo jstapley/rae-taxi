@@ -7,6 +7,7 @@ const staticRoutes = [
   { url: `${BASE_URL}/taxi`,         changeFrequency: 'monthly', priority: 0.9 },
   { url: `${BASE_URL}/car-rental`,   changeFrequency: 'monthly', priority: 0.9 },
   { url: `${BASE_URL}/blog`,         changeFrequency: 'weekly',  priority: 0.7 },
+  { url: `${BASE_URL}/about`,        changeFrequency: 'yearly',  priority: 0.6 },
   { url: `${BASE_URL}/contact`,      changeFrequency: 'yearly',  priority: 0.5 },
   { url: `${BASE_URL}/privacy-policy`, changeFrequency: 'yearly', priority: 0.3 },
   { url: `${BASE_URL}/terms`,        changeFrequency: 'yearly',  priority: 0.3 },

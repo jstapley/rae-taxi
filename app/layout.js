@@ -115,6 +115,7 @@ export default function RootLayout({ children }) {
                 <li><a href="/taxi" className="hover:text-white transition-colors">Taxi Service</a></li>
                 <li><a href="/car-rental" className="hover:text-white transition-colors">Car Rentals</a></li>
                 <li><a href="/blog" className="hover:text-white transition-colors">Blog</a></li>
+                <li><a href="/about" className="hover:text-white transition-colors">About</a></li>
                 <li><a href="/contact" className="hover:text-white transition-colors">Contact</a></li>
               </ul>
             </div>
