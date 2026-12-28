@@ -21,11 +21,8 @@ export default function Navbar() {
     <nav className="bg-[#166534] text-white shadow-lg sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-1 text-white no-underline">
-          <span className="text-lg font-extrabold tracking-tight leading-tight">Peridot</span>
-          <span className="text-[#CA8A04] font-semibold text-sm leading-tight ml-1">
-            Transportation Services
-          </span>
+        <Link href="/" className="flex items-center no-underline">
+          <img src="/logo.webp" alt="Peridot Transportation Services" className="h-10 w-auto" />
         </Link>
 
         {/* Desktop nav */}
