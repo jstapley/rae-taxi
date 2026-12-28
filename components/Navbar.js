@@ -22,9 +22,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
         {/* Logo */}
         <Link href="/" className="flex items-center no-underline">
-          <div className="bg-white rounded-lg px-3 py-1">
-            <img src="/logo.png" alt="Peridot Transportation Services" className="h-8 w-auto max-w-[200px]" />
-          </div>
+          <img src="/logo.png" alt="Peridot Transportation Services" className="h-10 w-auto max-w-[220px]" />
         </Link>
 
         {/* Desktop nav */}
