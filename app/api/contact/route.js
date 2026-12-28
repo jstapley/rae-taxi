@@ -41,8 +41,7 @@ export async function POST(request) {
         `,
       });
     } catch (emailErr) {
-      console.error('Email send failed:', emailErr.message, emailErr);
-      return NextResponse.json({ error: 'Email failed: ' + emailErr.message }, { status: 500 });
+      console.error('Email send failed:', emailErr.message);
     }
 
     return NextResponse.json({ message: 'Message received' }, { status: 201 });
