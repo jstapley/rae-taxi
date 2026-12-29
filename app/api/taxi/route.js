@@ -11,6 +11,7 @@ export async function POST(request) {
     const {
       customer_name,
       customer_phone,
+      customer_email,
       pickup_location,
       dropoff_location,
       pickup_datetime,
@@ -39,6 +40,7 @@ export async function POST(request) {
       .insert({
         customer_name: customer_name.trim(),
         customer_phone: customer_phone.trim(),
+        customer_email: customer_email?.trim() || null,
         pickup_location: pickup_location.trim(),
         dropoff_location: dropoff_location.trim(),
         pickup_datetime: pickup_datetime || null,

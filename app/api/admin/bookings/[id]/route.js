@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase';
+import { sendReviewEmail } from '@/lib/sendReviewEmail';
 
 const VALID_STATUSES = ['pending', 'confirmed', 'cancelled', 'completed'];
 
@@ -25,6 +26,14 @@ export async function PATCH(request, { params }) {
       .single();
 
     if (error) throw error;
+
+    if (status === 'completed' && data.customer_email) {
+      try {
+        await sendReviewEmail({ name: data.customer_name, email: data.customer_email });
+      } catch (emailErr) {
+        console.error('Review email scheduling failed:', emailErr.message);
+      }
+    }
 
     return NextResponse.json(data);
   } catch (err) {

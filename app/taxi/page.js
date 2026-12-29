@@ -39,6 +39,7 @@ export default function TaxiPage() {
   const [formData, setFormData] = useState({
     customer_name: '',
     customer_phone: '',
+    customer_email: '',
     pickup_location: '',
     dropoff_location: '',
     pickup_datetime: '',
@@ -237,6 +238,21 @@ export default function TaxiPage() {
                   className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
                 />
               </div>
+            </div>
+
+            {/* Email */}
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-1">
+                Email Address <span className="text-gray-400 font-normal">(optional)</span>
+              </label>
+              <input
+                type="email"
+                name="customer_email"
+                value={formData.customer_email}
+                onChange={handleChange}
+                placeholder="john@example.com"
+                className="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#CA8A04] focus:border-transparent"
+              />
             </div>
 
             {/* Pickup Location */}
